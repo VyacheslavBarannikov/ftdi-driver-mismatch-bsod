@@ -18,6 +18,8 @@ Faulting module: ftdibus!FT_Create
 
 To an observer the machine looks like it spontaneously rebooted.
 
+We can find people online who have encountered the same issue: https://mp.weixin.qq.com/s/9eYW2hdKuUkVOd922Y9H4w
+
 ## The cause
 
 * HVCI (Memory Integrity / Core Isolation) is enforced on Windows 11, so CFG
